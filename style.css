@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=DM+Serif+Text:ital@0;1&display=swap');
+
+*{
+    margin: 0 ;
+    padding: 0 ;
+    box-sizing: border-box;
+
+}
+
+nav{
+   text-align: center;
+   font-family: "Alkatra", system-ui;
+   background-image: linear-gradient(to left,#ad5389,#3c1053);
+   padding: 40px 0;
+}
+
+
+
+nav a {
+    text-decoration: none;
+    color: aliceblue;
+    margin: 10px 40px;
+    
+    
+}
+
+nav a:hover{
+background-color: rgba(246, 251, 251, 0.474);
+}
